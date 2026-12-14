@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://schraubi.repocity.io/sitemap.xml
